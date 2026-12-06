@@ -2,12 +2,12 @@
 
 # Lucas Reis
 
-**Desenvolvedor Full-Stack** · React · Next.js · TypeScript · NestJS
+**Desenvolvedor Full-Stack Sênior** · React · Next.js · TypeScript · NestJS
 
-Web, mobile, IoT e jogos · Santa Fé do Sul, SP
+Web, mobile, IA aplicada e jogos · Santa Fé do Sul, SP
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-pereira-dos-reis-60a49b18b/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-lucascodev.com-FF5722?style=flat-square)](https://lucascodev.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-codev/)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-lucascodev.com.br-FF5722?style=flat-square)](https://lucascodev.com.br/)
 [![Aura Cubic Digital](https://img.shields.io/badge/Aura_Cubic_Digital-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/Aura-Cubic-Digital)
 
 </div>
@@ -16,9 +16,9 @@ Web, mobile, IoT e jogos · Santa Fé do Sul, SP
 
 ### Sobre mim
 
-Desenvolvedor full-stack com foco em front-end React e Next.js, atuando também em APIs NestJS, apps React Native e integrações IoT. Gosto de código organizado em Clean Architecture, tipagem forte e produtos que chegam de fato ao usuário.
+Sou desenvolvedor full-stack sênior com foco em React, Next.js, NestJS e TypeScript, e há quase seis anos construo produtos web de ponta a ponta, da interface até a API. Gosto de código organizado em Clean Architecture, com a regra de negócio fora da interface, e nos últimos meses venho aplicando Spec-Driven Development para trabalhar com agentes de IA sem perder qualidade.
 
-- 💼 **Especialista em Desenvolvimento de Software** na [FITec](https://www.fiteclabs.org.br), desde 2023
+- 💼 **Técnico de Desenvolvimento de Software Sênior** na [FITec Labs](https://www.fiteclabs.org.br), desde 2023
 - 🧊 **Fundador e Desenvolvedor** da [Aura Cubic Digital](https://auracubicdigital.com.br), startup de desenvolvimento de aplicações
 - 🎓 Cursando Engenharia de Software na UNIASSELVI · Técnico em Desenvolvimento Web pela TreinaWeb
 
@@ -26,15 +26,16 @@ Desenvolvedor full-stack com foco em front-end React e Next.js, atuando também 
 
 ### Experiência
 
-**FITec** · Especialista em Desenvolvimento de Software · 2023 até hoje
+**FITec Labs** · Técnico de Desenvolvimento de Software Sênior · 2023 até hoje
 
-- **CLAMPER Mobi Smart:** plataforma IoT para gestão de recarga de veículos elétricos. Portal em Next.js 15 e React 19 com Clean Architecture, APIs NestJS com MQTT e JWT, app React Native com notificações push e geolocalização.
-- **Acer Conecta:** migração do front-end de React JS para React com TypeScript, Vite e Ant Design, com CI/CD em AWS CodePipeline.
-- Soluções com reconhecimento de placas veiculares usando IA.
+- **TestBed (RNP/MCTI):** projeto de saúde digital que leva totens de triagem automatizada para unidades de saúde. Atuo no frontend, nas extensões de navegador que conectam os dados dos totens ao atendimento e no painel de monitoramento, colaborando também no backend.
+- **SAVE:** sistema com visão computacional para identificar veículos roubados ou clonados, em que desenvolvi o aplicativo desktop em Flutter.
+- **CLAMPER Mobi Smart:** gestão de recarga e proteção para carregadores de veículos elétricos, em que desenvolvi o portal web e colaborei no app mobile e no backend.
+- **Acer Conecta:** modernização do frontend com migração para TypeScript e redesenho de componentes.
 
 **Aura Cubic Digital** · Fundador e Desenvolvedor
 
-- Produtos próprios, como o Aura Cubic CRM e o Mistura Certa, e sistemas sob medida para clientes.
+- Produtos próprios, como o Aura Cubic CRM, a Aura DataDock DB, o Aura Pipeline e o Mistura Certa, além de sistemas sob medida para clientes.
 
 **Freelancer** · desde 2022
 
@@ -50,9 +51,12 @@ Desenvolvedor full-stack com foco em front-end React e Next.js, atuando também 
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| [Aura DataDock DB](https://github.com/lucascodev/aura-datadock-db) | Extensão open source para VS Code que se conecta a mais de 30 bancos de dados, encontra sozinha os bancos em containers Docker e integra com Copilot, Claude, OpenAI e MCP. Disponível no [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=lucascodev.aura-datadock-db) e no [Open VSX](https://open-vsx.org/extension/lucascodev/aura-datadock-db) | TypeScript, VS Code API, MCP |
+| [Orquestra Office](https://github.com/lucascodev/orquestra-office) | Escritório em pixel art para agentes de código: cada sessão do Claude Code ou do Codex ganha uma mesa e pede aprovação pelo navegador ([demo](https://lucascodev.github.io/orquestra-office/demo/?modo=demo)) | Node.js, Docker |
 | [Aura Questor](https://github.com/lucascodev/aura-questor) | Rastreador de objetivos para World of Warcraft: missões, conquistas e mais, em uma janela própria. Disponível no [CurseForge](https://www.curseforge.com/wow/addons/aura-questor) | Lua |
 | [Aura Nameplate](https://github.com/lucascodev/aura-nameplate) | Addon de WoW que mostra na placa do alvo a magia que você acabou de conjurar (em desenvolvimento) | Lua |
-| [Portfólio](https://github.com/lucascodev/portfolio-lucascodev-profile) | Portfólio profissional responsivo com Clean Architecture e Framer Motion | Next.js 16, TypeScript |
+| [Portfólio](https://github.com/lucascodev/portfolio-lucascodev-profile) | Portfólio em 3D que é o próprio setup de trabalho, com um desktop Linux dentro do monitor | React 19, Vite, Three.js |
+| [Elo Lilás](https://github.com/lucascodev/elo-lilas) | Site de orientação e conexão com a rede de apoio para enfrentamento da violência doméstica, projeto extensionista da UNIASSELVI ([site](https://lucascodev.github.io/elo-lilas/)) | Next.js, TypeScript, Tailwind |
 | [Prompt Manager](https://github.com/lucascodev/nextjs-prompt-manager) | Gerenciador de prompts para uso com IA | Next.js 15, Prisma, PostgreSQL |
 | [Laravel API Auth](https://github.com/lucascodev/laravel-api-authentication-demo) | API REST com UUID, autenticação Sanctum e documentação OpenAPI | Laravel 11, PHP |
 | [Lambda Common Name](https://github.com/lucascodev/lambda-get-common-name) | AWS Lambda que extrai o Common Name (CN) de um certificado PEM | Node.js, AWS |
@@ -175,7 +179,7 @@ Desenvolvedor full-stack com foco em front-end React e Next.js, atuando também 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-pereira-dos-reis-60a49b18b/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-codev/)
 [![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://lucascodev.com.br)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucas.codev@hotmail.com)
 
