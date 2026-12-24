@@ -90,14 +90,15 @@ Escritório em pixel art para agentes de código: cada sessão do Claude Code ou
 </td>
 <td width="50%" valign="top">
 
-#### 🍳 [Mistura Certa](https://play.google.com/store/apps/details?id=com.auracubic.misturacerta)
+#### 🖥️ [Aura Dock](https://github.com/lucascodev/aura-dock)
 
-App de receitas com busca por nome ou ingrediente, plano semanal de refeições e lista de compras. Gratuito, com plano Premium.
+Dock, barra superior, gerenciador de arquivos, terminal e configurações para Windows 11, no estilo do macOS ou do GNOME. Open source e sem pacotes de terceiros.
 
-[![Google Play](https://img.shields.io/badge/Google_Play-disponível-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.auracubic.misturacerta)
-![Privado](https://img.shields.io/badge/código-privado-6B7280?style=flat-square)
+[![Site](https://img.shields.io/badge/site-Aura_Dock-2563EB?style=flat-square)](https://lucascodev.github.io/aura-dock/pt-BR/)
+[![Download](https://img.shields.io/github/v/release/lucascodev/aura-dock?style=flat-square&label=download)](https://github.com/lucascodev/aura-dock/releases/latest)
+[![Stars](https://img.shields.io/github/stars/lucascodev/aura-dock?style=flat-square&logo=github&label=stars)](https://github.com/lucascodev/aura-dock)
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,prisma" height="30" alt="React Native, Next.js, NestJS, Prisma" />
+<img src="https://skillicons.dev/icons?i=cs,dotnet" height="30" alt="C#, .NET" />
 
 </td>
 </tr>
@@ -107,6 +108,7 @@ App de receitas com busca por nome ou ingrediente, plano semanal de refeições 
 
 | Produto | O que é | Stack |
 |---|---|---|
+| [Mistura Certa](https://play.google.com/store/apps/details?id=com.auracubic.misturacerta) | App de receitas com busca por nome ou ingrediente, plano semanal de refeições e lista de compras, disponível no Google Play | <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,prisma" height="22" alt="React Native, Next.js, NestJS, Prisma" /> |
 | Aura Pipeline | Painel de deploy que roda na sua máquina, com execução local, por SSH ou por agente | <img src="https://skillicons.dev/icons?i=ts" height="22" alt="TypeScript" /> |
 | Aura Monitor | Monitoramento de hardware em tempo real: agente desktop, API e dashboard com modo kiosk | <img src="https://skillicons.dev/icons?i=tauri,react,nestjs,flutter" height="22" alt="Tauri, React, NestJS, Flutter" /> |
 | Aura Deck | App de stream deck, mídia e métricas do Aura Monitor pela rede local | <img src="https://skillicons.dev/icons?i=react" height="22" alt="React Native, Expo" /> |
@@ -116,7 +118,6 @@ App de receitas com busca por nome ou ingrediente, plano semanal de refeições 
 
 | Projeto | O que é | Stack |
 |---|---|---|
-| [Aura Dock](https://github.com/lucascodev/aura-dock) | Dock, barra superior, gerenciador de arquivos, terminal e configurações para Windows 11, no estilo do macOS ou do GNOME ([site](https://lucascodev.github.io/aura-dock/pt-BR/)) | <img src="https://skillicons.dev/icons?i=cs,dotnet" height="22" alt="C#, .NET" /> |
 | [Aura Questor](https://github.com/lucascodev/aura-questor) | Rastreador de objetivos para World of Warcraft, disponível no [CurseForge](https://www.curseforge.com/wow/addons/aura-questor) | <img src="https://skillicons.dev/icons?i=lua" height="22" alt="Lua" /> |
 | [Aura Nameplate](https://github.com/lucascodev/aura-nameplate) | Addon de WoW que mostra na placa do alvo a magia que você acabou de conjurar (em desenvolvimento) | <img src="https://skillicons.dev/icons?i=lua" height="22" alt="Lua" /> |
 | [Portfólio](https://github.com/lucascodev/portfolio-lucascodev-profile) | Portfólio em 3D que é o próprio setup de trabalho, com um desktop Linux dentro do monitor | <img src="https://skillicons.dev/icons?i=react,vite,ts" height="22" alt="React, Vite, TypeScript" /> |
