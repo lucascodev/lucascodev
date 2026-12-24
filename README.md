@@ -116,6 +116,7 @@ App de receitas com busca por nome ou ingrediente, plano semanal de refeições 
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [Aura Dock](https://github.com/lucascodev/aura-dock) | Dock, barra superior, gerenciador de arquivos, terminal e configurações para Windows 11, no estilo do macOS ou do GNOME ([site](https://lucascodev.github.io/aura-dock/pt-BR/)) | <img src="https://skillicons.dev/icons?i=cs,dotnet" height="22" alt="C#, .NET" /> |
 | [Aura Questor](https://github.com/lucascodev/aura-questor) | Rastreador de objetivos para World of Warcraft, disponível no [CurseForge](https://www.curseforge.com/wow/addons/aura-questor) | <img src="https://skillicons.dev/icons?i=lua" height="22" alt="Lua" /> |
 | [Aura Nameplate](https://github.com/lucascodev/aura-nameplate) | Addon de WoW que mostra na placa do alvo a magia que você acabou de conjurar (em desenvolvimento) | <img src="https://skillicons.dev/icons?i=lua" height="22" alt="Lua" /> |
 | [Portfólio](https://github.com/lucascodev/portfolio-lucascodev-profile) | Portfólio em 3D que é o próprio setup de trabalho, com um desktop Linux dentro do monitor | <img src="https://skillicons.dev/icons?i=react,vite,ts" height="22" alt="React, Vite, TypeScript" /> |
