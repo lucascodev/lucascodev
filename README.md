@@ -1,51 +1,53 @@
 <div align="center">
 
+**English** · [Português](https://github.com/lucascodev/lucascodev/blob/main/README.pt-BR.md)
+
 # Lucas Reis
 
-**Desenvolvedor Full-Stack Sênior** · React · Next.js · TypeScript · NestJS
+**Senior Full-Stack Developer** · React · Next.js · TypeScript · NestJS
 
-Web, mobile, IA aplicada e jogos · Santa Fé do Sul, SP
+Web, mobile, applied AI and games · Santa Fé do Sul, Brazil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-codev/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-lucascodev.com.br-FF5722?style=flat-square)](https://lucascodev.com.br/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-lucascodev.com.br-FF5722?style=flat-square)](https://lucascodev.com.br/)
 [![Aura Cubic Digital](https://img.shields.io/badge/Aura_Cubic_Digital-2563EB?style=flat-square&logo=github&logoColor=white)](https://github.com/Aura-Cubic-Digital)
 
 </div>
 
 ---
 
-### Sobre mim
+### About me
 
-Sou desenvolvedor full-stack sênior com foco em React, Next.js, NestJS e TypeScript, e há quase seis anos construo produtos web de ponta a ponta, da interface até a API. Gosto de código organizado em Clean Architecture, com a regra de negócio fora da interface, e nos últimos meses venho aplicando Spec-Driven Development para trabalhar com agentes de IA sem perder qualidade.
+I'm a senior full-stack developer focused on React, Next.js, NestJS and TypeScript, and for almost six years I've been building web products end to end, from the interface to the API. I like code organized with Clean Architecture, with the business rules out of the interface, and in recent months I've been applying Spec-Driven Development to work with AI agents without losing quality.
 
-- 💼 **Técnico de Desenvolvimento de Software Sênior** na [FITec Labs](https://www.fiteclabs.org.br), desde 2023
-- 🧊 **Fundador e Desenvolvedor** da [Aura Cubic Digital](https://auracubicdigital.com.br), startup de desenvolvimento de aplicações
-- 🎓 Cursando Engenharia de Software na UNIASSELVI · Técnico em Desenvolvimento Web pela TreinaWeb
-
----
-
-### Experiência
-
-**FITec Labs** · Técnico de Desenvolvimento de Software Sênior · 2023 até hoje
-
-- **TestBed (RNP/MCTI):** projeto de saúde digital que leva totens de triagem automatizada para unidades de saúde. Atuo no frontend, nas extensões de navegador que conectam os dados dos totens ao atendimento e no painel de monitoramento, colaborando também no backend.
-- **SAVE:** sistema com visão computacional para identificar veículos roubados ou clonados, em que desenvolvi o aplicativo desktop em Flutter.
-- **CLAMPER Mobi Smart:** gestão de recarga e proteção para carregadores de veículos elétricos, em que desenvolvi o portal web e colaborei no app mobile e no backend.
-- **Acer Conecta:** modernização do frontend com migração para TypeScript e redesenho de componentes.
-
-**Aura Cubic Digital** · Fundador e Desenvolvedor
-
-- Produtos próprios, como o Aura Cubic CRM, a Aura DataDock DB, o Aura Pipeline e o Mistura Certa, além de sistemas sob medida para clientes.
-
-**Freelancer** · desde 2022
-
-- Jogo 2D em Unity/C# usado no stand da **Seven Boys** na **Campus Party Brasil**.
-- Globo 3D interativo com **Three.js** e Laravel para a **DTCOM**, mostrando as confederações de futebol pelo mundo.
-- Sistema para médicos em React com cadastro de pacientes, prontuários e monitoramento de Covid.
+- 💼 **Senior Software Developer** at [FITec Labs](https://www.fiteclabs.org.br), since 2023
+- 🧊 **Founder and Developer** at [Aura Cubic Digital](https://auracubicdigital.com.br), an application development startup
+- 🎓 Studying Software Engineering at UNIASSELVI · Web Development technical course at TreinaWeb
 
 ---
 
-### Projetos em destaque
+### Experience
+
+**FITec Labs** · Senior Software Developer · 2023 to present
+
+- **TestBed (RNP/MCTI):** a digital health project that brings automated triage kiosks to health centers. I work on the frontend, on the browser extensions that connect the kiosk data to patient care and on the monitoring dashboard, and I also contribute to the backend.
+- **SAVE:** a computer vision system that identifies stolen or cloned vehicles, for which I built the desktop app in Flutter.
+- **CLAMPER Mobi Smart:** charging management and protection for electric vehicle chargers, for which I built the web portal and contributed to the mobile app and the backend.
+- **Acer Conecta:** frontend modernization, with a migration to TypeScript and redesigned components.
+
+**Aura Cubic Digital** · Founder and Developer
+
+- Our own products, such as Aura Cubic CRM, Aura DataDock DB, Aura Pipeline and Mistura Certa, as well as custom systems for clients.
+
+**Freelancer** · since 2022
+
+- 2D game in Unity/C# used at the **Seven Boys** booth at **Campus Party Brasil**.
+- Interactive 3D globe with **Three.js** and Laravel for **DTCOM**, showing the football confederations around the world.
+- React system for doctors, with patient registration, medical records and Covid monitoring.
+
+---
+
+### Featured projects
 
 <table>
 <tr>
@@ -53,7 +55,7 @@ Sou desenvolvedor full-stack sênior com foco em React, Next.js, NestJS e TypeSc
 
 #### 🗄️ [Aura DataDock DB](https://github.com/lucascodev/aura-datadock-db)
 
-Extensão open source para VS Code que se conecta a mais de 30 bancos de dados, encontra sozinha os bancos em containers Docker e gera queries com Copilot, Claude, OpenAI ou MCP.
+Open source VS Code extension that connects to more than 30 databases, finds the ones in Docker containers by itself and generates queries with Copilot, Claude, OpenAI or MCP.
 
 [![VS Code Marketplace](https://img.shields.io/badge/VS_Code-Marketplace-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=lucascodev.aura-datadock-db)
 [![Open VSX](https://img.shields.io/badge/Open_VSX-Registry-A60EE5?style=flat-square&logo=eclipseide&logoColor=white)](https://open-vsx.org/extension/lucascodev/aura-datadock-db)
@@ -66,10 +68,10 @@ Extensão open source para VS Code que se conecta a mais de 30 bancos de dados, 
 
 #### 💬 [Aura Cubic CRM](https://auracubiccrm.com.br)
 
-CRM por assinatura para empresas que vendem por WhatsApp, telefone e indicação: funil visual, propostas em PDF, follow-up automático e equipes com permissões.
+Subscription CRM for companies that sell through WhatsApp, phone and referrals: visual pipeline, PDF proposals, automatic follow-up and teams with permissions.
 
 [![Site](https://img.shields.io/badge/site-auracubiccrm.com.br-2563EB?style=flat-square)](https://auracubiccrm.com.br)
-![Privado](https://img.shields.io/badge/código-privado-6B7280?style=flat-square)
+![Private](https://img.shields.io/badge/code-private-6B7280?style=flat-square)
 
 <img src="https://skillicons.dev/icons?i=ts,nestjs,nextjs,docker" height="30" alt="TypeScript, NestJS, Next.js, Docker" />
 
@@ -80,9 +82,9 @@ CRM por assinatura para empresas que vendem por WhatsApp, telefone e indicação
 
 #### 🏢 [Orquestra Office](https://github.com/lucascodev/orquestra-office)
 
-Escritório em pixel art para agentes de código: cada sessão do Claude Code ou do Codex ganha uma mesa, mostra o que está fazendo e pede aprovação pelo navegador.
+Pixel art office for coding agents: each Claude Code or Codex session gets a desk, shows what it is doing and asks for approval in the browser.
 
-[![Demo](https://img.shields.io/badge/demo-ao_vivo-F59E0B?style=flat-square)](https://lucascodev.github.io/orquestra-office/demo/?modo=demo)
+[![Demo](https://img.shields.io/badge/demo-live-F59E0B?style=flat-square)](https://lucascodev.github.io/orquestra-office/demo/?modo=demo)
 [![Stars](https://img.shields.io/github/stars/lucascodev/orquestra-office?style=flat-square&logo=github&label=stars)](https://github.com/lucascodev/orquestra-office)
 
 <img src="https://skillicons.dev/icons?i=nodejs,docker" height="30" alt="Node.js, Docker" />
@@ -92,9 +94,9 @@ Escritório em pixel art para agentes de código: cada sessão do Claude Code ou
 
 #### 🖥️ [Aura Dock](https://github.com/lucascodev/aura-dock)
 
-Dock, barra superior, gerenciador de arquivos, terminal e configurações para Windows 11, no estilo do macOS ou do GNOME. Open source e sem pacotes de terceiros.
+Dock, top bar, file manager, terminal and settings for Windows 11, in the style of macOS, GNOME or KDE. Open source and with no third-party packages.
 
-[![Site](https://img.shields.io/badge/site-Aura_Dock-2563EB?style=flat-square)](https://lucascodev.github.io/aura-dock/pt-BR/)
+[![Site](https://img.shields.io/badge/site-Aura_Dock-2563EB?style=flat-square)](https://lucascodev.github.io/aura-dock/)
 [![Download](https://img.shields.io/github/v/release/lucascodev/aura-dock?style=flat-square&label=download)](https://github.com/lucascodev/aura-dock/releases/latest)
 [![Stars](https://img.shields.io/github/stars/lucascodev/aura-dock?style=flat-square&logo=github&label=stars)](https://github.com/lucascodev/aura-dock)
 
@@ -104,28 +106,28 @@ Dock, barra superior, gerenciador de arquivos, terminal e configurações para W
 </tr>
 </table>
 
-#### Outros produtos da Aura Cubic Digital
+#### Other Aura Cubic Digital products
 
-| Produto | O que é | Stack |
+| Product | What it is | Stack |
 |---|---|---|
-| [Mistura Certa](https://play.google.com/store/apps/details?id=com.auracubic.misturacerta) | App de receitas com busca por nome ou ingrediente, plano semanal de refeições e lista de compras, disponível no Google Play | <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,prisma" height="22" alt="React Native, Next.js, NestJS, Prisma" /> |
-| Aura Pipeline | Painel de deploy que roda na sua máquina, com execução local, por SSH ou por agente | <img src="https://skillicons.dev/icons?i=ts" height="22" alt="TypeScript" /> |
-| Aura Monitor | Monitoramento de hardware em tempo real: agente desktop, API e dashboard com modo kiosk | <img src="https://skillicons.dev/icons?i=tauri,react,nestjs,flutter" height="22" alt="Tauri, React, NestJS, Flutter" /> |
-| Aura Deck | App de stream deck, mídia e métricas do Aura Monitor pela rede local | <img src="https://skillicons.dev/icons?i=react" height="22" alt="React Native, Expo" /> |
-| Aura Crypto Miner | Tycoon de mineração de criptomoedas em 3D isométrico (em desenvolvimento) | <img src="https://skillicons.dev/icons?i=unreal,cpp" height="22" alt="Unreal Engine, C++" /> |
+| [Mistura Certa](https://play.google.com/store/apps/details?id=com.auracubic.misturacerta) | Recipe app with search by name or ingredient, a weekly meal plan and a shopping list, available on Google Play | <img src="https://skillicons.dev/icons?i=react,nextjs,nestjs,prisma" height="22" alt="React Native, Next.js, NestJS, Prisma" /> |
+| Aura Pipeline | Deploy dashboard that runs on your machine, with local, SSH or agent execution | <img src="https://skillicons.dev/icons?i=ts" height="22" alt="TypeScript" /> |
+| Aura Monitor | Real-time hardware monitoring: desktop agent, API and dashboard with a kiosk mode | <img src="https://skillicons.dev/icons?i=tauri,react,nestjs,flutter" height="22" alt="Tauri, React, NestJS, Flutter" /> |
+| Aura Deck | Stream deck app with media controls and Aura Monitor metrics over the local network | <img src="https://skillicons.dev/icons?i=react" height="22" alt="React Native, Expo" /> |
+| Aura Crypto Miner | Isometric 3D cryptocurrency mining tycoon (in development) | <img src="https://skillicons.dev/icons?i=unreal,cpp" height="22" alt="Unreal Engine, C++" /> |
 
-#### Outros projetos públicos
+#### Other public projects
 
-| Projeto | O que é | Stack |
+| Project | What it is | Stack |
 |---|---|---|
-| [Aura Questor](https://github.com/lucascodev/aura-questor) | Rastreador de objetivos para World of Warcraft, disponível no [CurseForge](https://www.curseforge.com/wow/addons/aura-questor) | <img src="https://skillicons.dev/icons?i=lua" height="22" alt="Lua" /> |
-| [Aura Nameplate](https://github.com/lucascodev/aura-nameplate) | Addon de WoW que mostra na placa do alvo a magia que você acabou de conjurar (em desenvolvimento) | <img src="https://skillicons.dev/icons?i=lua" height="22" alt="Lua" /> |
-| [Portfólio](https://github.com/lucascodev/portfolio-lucascodev-profile) | Portfólio em 3D que é o próprio setup de trabalho, com um desktop Linux dentro do monitor | <img src="https://skillicons.dev/icons?i=react,vite,ts" height="22" alt="React, Vite, TypeScript" /> |
-| [Elo Lilás](https://github.com/lucascodev/elo-lilas) | Site de apoio ao enfrentamento da violência doméstica, projeto extensionista da UNIASSELVI ([site](https://lucascodev.github.io/elo-lilas/)) | <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind" height="22" alt="Next.js, TypeScript, Tailwind" /> |
-| [Prompt Manager](https://github.com/lucascodev/nextjs-prompt-manager) | Gerenciador de prompts para uso com IA | <img src="https://skillicons.dev/icons?i=nextjs,prisma,postgres" height="22" alt="Next.js, Prisma, PostgreSQL" /> |
-| [Let Me Ask](https://github.com/lucascodev/let-me-ask-app) | Salas e perguntas em tempo real, feito no NLW Agents da Rocketseat ([API](https://github.com/lucascodev/let-me-ask-api)) | <img src="https://skillicons.dev/icons?i=react,nodejs,postgres" height="22" alt="React, Node.js, PostgreSQL" /> |
-| [Laravel API Auth](https://github.com/lucascodev/laravel-api-authentication-demo) | API REST com UUID, autenticação Sanctum e documentação OpenAPI | <img src="https://skillicons.dev/icons?i=laravel,php" height="22" alt="Laravel, PHP" /> |
-| [Lambda Common Name](https://github.com/lucascodev/lambda-get-common-name) | AWS Lambda que extrai o Common Name de um certificado PEM | <img src="https://skillicons.dev/icons?i=nodejs,aws" height="22" alt="Node.js, AWS" /> |
+| [Aura Questor](https://github.com/lucascodev/aura-questor) | Objective tracker for World of Warcraft, available on [CurseForge](https://www.curseforge.com/wow/addons/aura-questor) | <img src="https://skillicons.dev/icons?i=lua" height="22" alt="Lua" /> |
+| [Aura Nameplate](https://github.com/lucascodev/aura-nameplate) | WoW addon that shows the spell you just cast on the target nameplate (in development) | <img src="https://skillicons.dev/icons?i=lua" height="22" alt="Lua" /> |
+| [Portfolio](https://github.com/lucascodev/portfolio-lucascodev-profile) | 3D portfolio shaped as my own work setup, with a Linux desktop inside the monitor | <img src="https://skillicons.dev/icons?i=react,vite,ts" height="22" alt="React, Vite, TypeScript" /> |
+| [Elo Lilás](https://github.com/lucascodev/elo-lilas) | Website that supports the fight against domestic violence, a UNIASSELVI community outreach project ([site](https://lucascodev.github.io/elo-lilas/)) | <img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind" height="22" alt="Next.js, TypeScript, Tailwind" /> |
+| [Prompt Manager](https://github.com/lucascodev/nextjs-prompt-manager) | Prompt manager for use with AI | <img src="https://skillicons.dev/icons?i=nextjs,prisma,postgres" height="22" alt="Next.js, Prisma, PostgreSQL" /> |
+| [Let Me Ask](https://github.com/lucascodev/let-me-ask-app) | Rooms and questions in real time, built at Rocketseat's NLW Agents ([API](https://github.com/lucascodev/let-me-ask-api)) | <img src="https://skillicons.dev/icons?i=react,nodejs,postgres" height="22" alt="React, Node.js, PostgreSQL" /> |
+| [Laravel API Auth](https://github.com/lucascodev/laravel-api-authentication-demo) | REST API with UUID, Sanctum authentication and OpenAPI documentation | <img src="https://skillicons.dev/icons?i=laravel,php" height="22" alt="Laravel, PHP" /> |
+| [Lambda Common Name](https://github.com/lucascodev/lambda-get-common-name) | AWS Lambda that extracts the Common Name from a PEM certificate | <img src="https://skillicons.dev/icons?i=nodejs,aws" height="22" alt="Node.js, AWS" /> |
 
 ---
 
@@ -133,44 +135,44 @@ Dock, barra superior, gerenciador de arquivos, terminal e configurações para W
 
 <div align="center">
 
-**No dia a dia**
+**Day to day**
 
 <img src="https://skillicons.dev/icons?i=ts,react,nextjs,nodejs,nestjs,tailwind,postgres,prisma,docker,githubactions&perline=10" alt="TypeScript, React, Next.js, Node.js, NestJS, Tailwind, PostgreSQL, Prisma, Docker, GitHub Actions" />
 
-**Mobile e desktop**
+**Mobile and desktop**
 
 <img src="https://skillicons.dev/icons?i=react,flutter,dart,tauri&perline=10" alt="React Native, Flutter, Dart, Tauri" />
 
-**Também trabalho com**
+**I also work with**
 
 <img src="https://skillicons.dev/icons?i=js,vite,angular,express,py,django,laravel,php,mysql,redis,firebase,supabase,aws,jest&perline=14" alt="JavaScript, Vite, Angular, Express, Python, Django, Laravel, PHP, MySQL, Redis, Firebase, Supabase, AWS, Jest" />
 
-**Jogos**
+**Games**
 
 <img src="https://skillicons.dev/icons?i=unity,cs,unreal,cpp,lua,godot&perline=10" alt="Unity, C#, Unreal Engine, C++, Lua, Godot" />
 
-<sub>E mais: Three.js, Fastify, Drizzle, Socket.IO, RabbitMQ, MQTT, Expo, Ant Design e MCP</sub>
+<sub>And more: Three.js, Fastify, Drizzle, Socket.IO, RabbitMQ, MQTT, Expo, Ant Design and MCP</sub>
 
 </div>
 
 ---
 
-### Certificações
+### Certifications
 
 <div align="center">
 
-| Certificação | Emissor | Ano |
+| Certification | Issuer | Year |
 |---|---|---|
 | [🏅 GitHub Copilot](https://www.credly.com/badges/e2c31236-1d1a-4b0b-a9d0-e2660ca74df4/linked_in_profile) | GitHub | 2025 |
 | GitHub Copilot Challenge | Microsoft | 2025 |
-| NLW Agents: Avançado | Rocketseat | 2025 |
-| Carreira IA: do zero ao primeiro agente automático com n8n | Rocketseat | 2026 |
+| NLW Agents: Advanced | Rocketseat | 2025 |
+| AI Career: from zero to the first automated agent with n8n | Rocketseat | 2026 |
 
 </div>
 
 ---
 
-### Contribuições
+### Contributions
 
 <div align="center">
 
@@ -180,7 +182,7 @@ Dock, barra superior, gerenciador de arquivos, terminal e configurações para W
 <img alt="github-snake" src="https://raw.githubusercontent.com/lucascodev/lucascodev/outputs/github-snake.svg" />
 </picture>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=lucascodev&theme=tokyonight&locale=pt_BR&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=lucascodev&theme=tokyonight&hide_border=true)
 
 ![Top Languages](stats/leaderboard_by_weighted.png)
 
@@ -188,12 +190,12 @@ Dock, barra superior, gerenciador de arquivos, terminal e configurações para W
 
 ---
 
-### Contato
+### Contact
 
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-codev/)
-[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://lucascodev.com.br)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white)](https://lucascodev.com.br)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucas.codev@hotmail.com)
 
 </div>
